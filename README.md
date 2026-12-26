@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ranjith1807/DSA-Leetcode/tree/master/0002-add-two-numbers) |
+| [0171-excel-sheet-column-number](https://github.com/ranjith1807/DSA-Leetcode/tree/master/0171-excel-sheet-column-number) |
 ## Recursion
 |  |
 | ------- |
@@ -19,4 +20,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/ranjith1807/DSA-Leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0171-excel-sheet-column-number](https://github.com/ranjith1807/DSA-Leetcode/tree/master/0171-excel-sheet-column-number) |
 <!---LeetCode Topics End-->
