@@ -21,4 +21,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/ranjith1807/DSA-Leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0171-excel-sheet-column-number](https://github.com/ranjith1807/DSA-Leetcode/tree/master/0171-excel-sheet-column-number) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/ranjith1807/DSA-Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
